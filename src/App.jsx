@@ -10,7 +10,8 @@ export default function App() {
     setLoading(true);
 
     try {
-      const res = await fetch(`http://localhost:5000/weather?city=${city}`);
+      const res = await fetch(`https://weather-back-4zdb.onrender.com/weather?city=${city}`);
+
       const result = await res.json();
 
       setTimeout(() => {
